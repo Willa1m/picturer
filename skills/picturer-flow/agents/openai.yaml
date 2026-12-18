@@ -1,0 +1,4 @@
+interface:
+  display_name: "Picturer 创作接力"
+  short_description: "从一句想法整理新角色或一图三款交接卡，按主图复核并给出修订词"
+  default_prompt: "使用 $picturer-flow 按我的需求生成可粘贴到 Picturer 的交接卡。"
